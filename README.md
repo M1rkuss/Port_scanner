@@ -1,2 +1,13 @@
-# Port_scanner
-Multi-threaded TCP port scanner and service banner grabber for network security auditing
+# Multi-Threaded TCP Port & Security Scanner
+
+Инструмент на Python для быстрого аудита сетевой доступности хостов, определения запущенных служб (Banner Grabbing) и выявления потенциально небезопасных открытых портов.
+
+## Возможности
+- **Многопоточное сканирование:** использование `ThreadPoolExecutor` позволяет проверить список портов за 1–2 секунды.
+- **Banner Grabbing:** считывание заголовков и версий сетевых служб (SSH, HTTP и др.) для первичной инвентаризации.
+- **Оценка базовых рисков:** автоматическая подсветка портов, опасных при публикации в открытый интернет (Telnet, FTP, SMB, RDP, открытые порты СУБД).
+- **Без внешних зависимостей:** работает на стандартных библиотеках Python 3 (`socket`, `concurrent.futures`, `datetime`).
+
+## Запуск
+```bash
+python port_scanner.py
